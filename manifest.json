@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "huaweicloud",
+  "binary": "huaweicloud-aad.exe",
+  "capability": "deploy",
+  "category": "firewall",
+  "display_name_key": "plugin.huaweicloud-aad.name",
+  "icon": "huaweicloud.svg",
+  "min_core_version": "",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "huaweicloud-aad",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.2.2"
+}
